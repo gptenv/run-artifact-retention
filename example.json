@@ -1,0 +1,72 @@
+{
+  "request": {
+    "as_of": 500,
+    "minimum_newest": 1,
+    "keep_seconds": 100,
+    "runs": [
+      {
+        "id": "A1",
+        "group": "main",
+        "created_at": 200,
+        "bytes": 10,
+        "pinned": false
+      },
+      {
+        "id": "A2",
+        "group": "main",
+        "created_at": 300,
+        "bytes": 20,
+        "pinned": false
+      },
+      {
+        "id": "A3",
+        "group": "main",
+        "created_at": 400,
+        "bytes": 30,
+        "pinned": false
+      },
+      {
+        "id": "B1",
+        "group": "docs",
+        "created_at": 100,
+        "bytes": 15,
+        "pinned": false
+      },
+      {
+        "id": "A0",
+        "group": "main",
+        "created_at": 150,
+        "bytes": 5,
+        "pinned": true
+      }
+    ]
+  },
+  "result": {
+    "retained": [
+      {
+        "id": "A3",
+        "reasons": [
+          "newest",
+          "age"
+        ]
+      },
+      {
+        "id": "A0",
+        "reasons": [
+          "pinned"
+        ]
+      },
+      {
+        "id": "B1",
+        "reasons": [
+          "newest"
+        ]
+      }
+    ],
+    "eligible": [
+      "A2",
+      "A1"
+    ],
+    "eligible_bytes": 30
+  }
+}
